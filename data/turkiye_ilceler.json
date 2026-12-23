@@ -79,7 +79,7 @@
       "latitude": 37.4229083,
       "longitude": 34.8731665,
       "display_name": "SINIR_DISI:Pozantı, Atatürk Caddesi, Kurtuluş, Gökbez, Pozantı, Adana, Akdeniz Bölgesi, Tür",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Adana",
@@ -207,7 +207,7 @@
       "latitude": 37.8973577,
       "longitude": 30.0097784,
       "display_name": "SINIR_DISI:Başmakçı, Afyonkarahisar, Ege Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Afyonkarahisar",
@@ -247,7 +247,7 @@
       "latitude": 37.9021127,
       "longitude": 29.8623942,
       "display_name": "SINIR_DISI:Dazkırı, Aşağı Yenice, Dazkırı, Afyonkarahisar, Ege Bölgesi, 03950, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Afyonkarahisar",
@@ -271,7 +271,7 @@
       "latitude": 38.0270542,
       "longitude": 29.921358,
       "display_name": "SINIR_DISI:Evciler, Afyonkarahisar, Ege Bölgesi, 03960, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Afyonkarahisar",
@@ -431,7 +431,7 @@
       "latitude": 40.7831959,
       "longitude": 35.0242149,
       "display_name": "SINIR_DISI:Hamamözü, Amasya, Karadeniz Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Amasya",
@@ -647,7 +647,7 @@
       "latitude": 38.9389329,
       "longitude": 33.5438843,
       "display_name": "SINIR_DISI:Şereflikoçhisar, Ankara, İç Anadolu Bölgesi, 06950, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Ankara",
@@ -871,7 +871,7 @@
       "latitude": 40.8108286,
       "longitude": 41.5270854,
       "display_name": "SINIR_DISI:Yusufeli, Artvin, Karadeniz Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Aydın",
@@ -1031,7 +1031,7 @@
       "latitude": 39.3180962,
       "longitude": 26.6916708,
       "display_name": "SINIR_DISI:Ayvalık, Balıkesir, Marmara Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Balıkesir",
@@ -1303,7 +1303,7 @@
       "latitude": 39.4339592,
       "longitude": 40.5451195,
       "display_name": "SINIR_DISI:Yedisu, Bingöl, Doğu Anadolu Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Bitlis",
@@ -1383,7 +1383,7 @@
       "latitude": 40.3983169,
       "longitude": 30.7866167,
       "display_name": "SINIR_DISI:Göynük, Bolu, Karadeniz Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Bolu",
@@ -1447,7 +1447,7 @@
       "latitude": 36.9961788,
       "longitude": 29.5467695,
       "display_name": "SINIR_DISI:Altınyayla, Burdur, Akdeniz Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Burdur",
@@ -1479,7 +1479,7 @@
       "latitude": 37.1510866,
       "longitude": 29.5107155,
       "display_name": "SINIR_DISI:Gölhisar, Burdur, Akdeniz Bölgesi, 15400, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Burdur",
@@ -1551,7 +1551,7 @@
       "latitude": 39.6772243,
       "longitude": 29.1538215,
       "display_name": "SINIR_DISI:Harmancık, Bursa, Marmara Bölgesi, 16770, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Bursa",
@@ -1575,7 +1575,7 @@
       "latitude": 40.2159844,
       "longitude": 28.3590588,
       "display_name": "SINIR_DISI:Karacabey, Bursa, Marmara Bölgesi, 16700, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Bursa",
@@ -2047,7 +2047,7 @@
       "latitude": 38.3005877,
       "longitude": 29.7373813,
       "display_name": "SINIR_DISI:Çivril, Denizli, Ege Bölgesi, 20600, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Denizli",
@@ -2255,7 +2255,7 @@
       "latitude": 40.725028,
       "longitude": 26.0845671,
       "display_name": "SINIR_DISI:Enez, Edirne, Marmara Bölgesi, 22700, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Edirne",
@@ -2271,7 +2271,7 @@
       "latitude": 40.9217064,
       "longitude": 26.3839845,
       "display_name": "SINIR_DISI:İpsala, Edirne, Marmara Bölgesi, 22400, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Edirne",
@@ -2279,7 +2279,7 @@
       "latitude": 40.8548793,
       "longitude": 26.6303057,
       "display_name": "SINIR_DISI:Keşan, Edirne, Marmara Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Edirne",
@@ -2343,7 +2343,7 @@
       "latitude": 38.5634309,
       "longitude": 40.134504,
       "display_name": "SINIR_DISI:Arıcak, Elazığ, Doğu Anadolu Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Elazığ",
@@ -2679,7 +2679,7 @@
       "latitude": 39.3842744,
       "longitude": 31.8096766,
       "display_name": "SINIR_DISI:Günyüzü, Eskişehir, İç Anadolu Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Eskişehir",
@@ -3031,7 +3031,7 @@
       "latitude": 37.3067629,
       "longitude": 44.5725083,
       "display_name": "SINIR_DISI:Şemdinli, Hakkâri, Doğu Anadolu Bölgesi, 30800, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Hakkari",
@@ -3255,7 +3255,7 @@
       "latitude": 38.3002867,
       "longitude": 31.1743457,
       "display_name": "SINIR_DISI:Yalvaç, Isparta, Akdeniz Bölgesi, 32400, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Isparta",
@@ -4319,7 +4319,7 @@
       "latitude": 41.3460333,
       "longitude": 26.9183378,
       "display_name": "SINIR_DISI:Pehlivanköy, İstasyon Caddesi, Kazımdirik Mahallesi, Pehlivanköy, Kırklareli, Ma",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Kırklareli",
@@ -4343,7 +4343,7 @@
       "latitude": 39.6250244,
       "longitude": 34.0962165,
       "display_name": "SINIR_DISI:Akçakent, Kırşehir, İç Anadolu Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Kırşehir",
@@ -4367,7 +4367,7 @@
       "latitude": 39.6035963,
       "longitude": 34.4158032,
       "display_name": "SINIR_DISI:Çiçekdağı, Kırşehir, İç Anadolu Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Kırşehir",
@@ -4407,7 +4407,7 @@
       "latitude": 40.8105337,
       "longitude": 29.3473731,
       "display_name": "SINIR_DISI:Çayırova, 2255. Sokak, Cumhuriyet Mahallesi, Gebze, Kocaeli, Marmara Bölgesi, 41",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Kocaeli",
@@ -4415,7 +4415,7 @@
       "latitude": 40.7914044,
       "longitude": 29.3919092,
       "display_name": "SINIR_DISI:Darıca, İstanbul - Kocaeli Yolu, İstasyon Mahallesi, Gebze, Kocaeli, Marmara Böl",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Kocaeli",
@@ -4463,7 +4463,7 @@
       "latitude": 41.0703914,
       "longitude": 30.1523298,
       "display_name": "SINIR_DISI:Kandıra, Kocaeli, Marmara Bölgesi, 41600, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Kocaeli",
@@ -4767,7 +4767,7 @@
       "latitude": 39.8014005,
       "longitude": 29.6118544,
       "display_name": "SINIR_DISI:Domaniç, Kütahya, Ege Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Kütahya",
@@ -4855,7 +4855,7 @@
       "latitude": 39.0422423,
       "longitude": 38.4898342,
       "display_name": "SINIR_DISI:Arapgir, Malatya, Doğu Anadolu Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Malatya",
@@ -5375,7 +5375,7 @@
       "latitude": 39.1461406,
       "longitude": 42.5409459,
       "display_name": "SINIR_DISI:Malazgirt, Muş, Doğu Anadolu Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Muş",
@@ -5439,7 +5439,7 @@
       "latitude": 39.2111791,
       "longitude": 34.7818429,
       "display_name": "SINIR_DISI:Kozaklı, Nevşehir, İç Anadolu Bölgesi, 50600, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Nevşehir",
@@ -5823,7 +5823,7 @@
       "latitude": 41.0940608,
       "longitude": 30.691709,
       "display_name": "SINIR_DISI:Karasu, Sakarya, Marmara Bölgesi, 54500, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Sakarya",
@@ -5831,7 +5831,7 @@
       "latitude": 41.0340469,
       "longitude": 30.3055351,
       "display_name": "SINIR_DISI:Kaynarca, Sakarya, Marmara Bölgesi, 54650, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Sakarya",
@@ -5839,7 +5839,7 @@
       "latitude": 41.0542812,
       "longitude": 30.8507446,
       "display_name": "SINIR_DISI:Kocaali, Sakarya, Marmara Bölgesi, 54800, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Sakarya",
@@ -5879,7 +5879,7 @@
       "latitude": 40.3965784,
       "longitude": 30.4921608,
       "display_name": "SINIR_DISI:Taraklı, Sakarya, Marmara Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Samsun",
@@ -6143,7 +6143,7 @@
       "latitude": 41.9483005,
       "longitude": 34.3395857,
       "display_name": "SINIR_DISI:Türkeli, Sinop, Karadeniz Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Sivas",
@@ -6191,7 +6191,7 @@
       "latitude": 40.0612887,
       "longitude": 38.6084307,
       "display_name": "SINIR_DISI:Gölova, Sivas, İç Anadolu Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Sivas",
@@ -7375,7 +7375,7 @@
       "latitude": 37.4711631,
       "longitude": 41.9111268,
       "display_name": "SINIR_DISI:Güçlükonak, Şırnak, Güneydoğu Anadolu Bölgesi, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Şırnak",
@@ -7383,7 +7383,7 @@
       "latitude": 37.3401862,
       "longitude": 41.8924031,
       "display_name": "SINIR_DISI:İdil, Şırnak, Güneydoğu Anadolu Bölgesi, 73302, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Şırnak",
@@ -7535,7 +7535,7 @@
       "latitude": 40.5196199,
       "longitude": 28.8280114,
       "display_name": "SINIR_DISI:Armutlu, Yalova, Marmara Bölgesi, 77500, Türkiye",
-      "sinir_disi": true
+      "sinir_disi": false
     },
     {
       "il": "Yalova",
