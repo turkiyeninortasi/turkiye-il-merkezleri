@@ -1,0 +1,746 @@
+{
+  "_metadata": {
+    "title": "Türkiye İl Coğrafi Merkezleri — GADM Poligon Centroid",
+    "description": "GADM 4.1 il sınır poligonlarının geometrik merkezi — Shapely centroid. Nominatim değil, gerçek poligon ortası.",
+    "method": "Shapely centroid / representative_point — GADM 4.1",
+    "coordinate_system": "WGS84",
+    "source": "GADM 4.1 (https://gadm.org)",
+    "turkiye_merkezi": {
+      "lat": 39.245472,
+      "lon": 35.487361,
+      "aciklama": "Eşrefpaşa, Yozgat — Türkiye'nin coğrafi merkezi"
+    },
+    "toplam_il": 81
+  },
+  "iller": [
+    {
+      "il": "Adana",
+      "latitude": 37.461716,
+      "longitude": 35.594466,
+      "google_maps": "https://www.google.com/maps?q=37.461716,35.594466",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.461716&mlon=35.594466&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Adana"
+    },
+    {
+      "il": "Adıyaman",
+      "latitude": 37.804385,
+      "longitude": 38.335403,
+      "google_maps": "https://www.google.com/maps?q=37.804385,38.335403",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.804385&mlon=38.335403&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Adiyaman"
+    },
+    {
+      "il": "Afyonkarahisar",
+      "latitude": 38.622625,
+      "longitude": 30.656505,
+      "google_maps": "https://www.google.com/maps?q=38.622625,30.656505",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.622625&mlon=30.656505&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Afyon"
+    },
+    {
+      "il": "Ağrı",
+      "latitude": 39.574569,
+      "longitude": 43.266894,
+      "google_maps": "https://www.google.com/maps?q=39.574569,43.266894",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.574569&mlon=43.266894&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Agri"
+    },
+    {
+      "il": "Aksaray",
+      "latitude": 38.371435,
+      "longitude": 33.841521,
+      "google_maps": "https://www.google.com/maps?q=38.371435,33.841521",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.371435&mlon=33.841521&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Aksaray"
+    },
+    {
+      "il": "Amasya",
+      "latitude": 40.690914,
+      "longitude": 35.720456,
+      "google_maps": "https://www.google.com/maps?q=40.690914,35.720456",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.690914&mlon=35.720456&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Amasya"
+    },
+    {
+      "il": "Ankara",
+      "latitude": 39.795762,
+      "longitude": 32.616986,
+      "google_maps": "https://www.google.com/maps?q=39.795762,32.616986",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.795762&mlon=32.616986&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Ankara"
+    },
+    {
+      "il": "Antalya",
+      "latitude": 36.75985,
+      "longitude": 31.936463,
+      "google_maps": "https://www.google.com/maps?q=36.75985,31.936463",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.75985&mlon=31.936463&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Antalya"
+    },
+    {
+      "il": "Ardahan",
+      "latitude": 41.116706,
+      "longitude": 42.762588,
+      "google_maps": "https://www.google.com/maps?q=41.116706,42.762588",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.116706&mlon=42.762588&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Ardahan"
+    },
+    {
+      "il": "Artvin",
+      "latitude": 41.108452,
+      "longitude": 41.815441,
+      "google_maps": "https://www.google.com/maps?q=41.108452,41.815441",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.108452&mlon=41.815441&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Artvin"
+    },
+    {
+      "il": "Aydın",
+      "latitude": 37.752662,
+      "longitude": 28.017538,
+      "google_maps": "https://www.google.com/maps?q=37.752662,28.017538",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.752662&mlon=28.017538&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Aydin"
+    },
+    {
+      "il": "Balıkesir",
+      "latitude": 39.675738,
+      "longitude": 27.864977,
+      "google_maps": "https://www.google.com/maps?q=39.675738,27.864977",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.675738&mlon=27.864977&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Balikesir"
+    },
+    {
+      "il": "Bartın",
+      "latitude": 41.548261,
+      "longitude": 32.466532,
+      "google_maps": "https://www.google.com/maps?q=41.548261,32.466532",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.548261&mlon=32.466532&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Bartın"
+    },
+    {
+      "il": "Batman",
+      "latitude": 38.003268,
+      "longitude": 41.408335,
+      "google_maps": "https://www.google.com/maps?q=38.003268,41.408335",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.003268&mlon=41.408335&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Batman"
+    },
+    {
+      "il": "Bayburt",
+      "latitude": 40.235241,
+      "longitude": 40.229747,
+      "google_maps": "https://www.google.com/maps?q=40.235241,40.229747",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.235241&mlon=40.229747&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Bayburt"
+    },
+    {
+      "il": "Bilecik",
+      "latitude": 40.114586,
+      "longitude": 30.11842,
+      "google_maps": "https://www.google.com/maps?q=40.114586,30.11842",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.114586&mlon=30.11842&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Bilecik"
+    },
+    {
+      "il": "Bingöl",
+      "latitude": 39.045195,
+      "longitude": 40.722396,
+      "google_maps": "https://www.google.com/maps?q=39.045195,40.722396",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.045195&mlon=40.722396&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Bingöl"
+    },
+    {
+      "il": "Bitlis",
+      "latitude": 38.550191,
+      "longitude": 42.401465,
+      "google_maps": "https://www.google.com/maps?q=38.550191,42.401465",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.550191&mlon=42.401465&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Bitlis"
+    },
+    {
+      "il": "Bolu",
+      "latitude": 40.601788,
+      "longitude": 31.669253,
+      "google_maps": "https://www.google.com/maps?q=40.601788,31.669253",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.601788&mlon=31.669253&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Bolu"
+    },
+    {
+      "il": "Burdur",
+      "latitude": 37.421729,
+      "longitude": 30.091322,
+      "google_maps": "https://www.google.com/maps?q=37.421729,30.091322",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.421729&mlon=30.091322&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Burdur"
+    },
+    {
+      "il": "Bursa",
+      "latitude": 40.1144,
+      "longitude": 29.024069,
+      "google_maps": "https://www.google.com/maps?q=40.1144,29.024069",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.1144&mlon=29.024069&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Bursa"
+    },
+    {
+      "il": "Denizli",
+      "latitude": 37.73456,
+      "longitude": 29.262836,
+      "google_maps": "https://www.google.com/maps?q=37.73456,29.262836",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.73456&mlon=29.262836&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Denizli"
+    },
+    {
+      "il": "Diyarbakır",
+      "latitude": 38.13569,
+      "longitude": 40.346686,
+      "google_maps": "https://www.google.com/maps?q=38.13569,40.346686",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.13569&mlon=40.346686&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Diyarbakir"
+    },
+    {
+      "il": "Düzce",
+      "latitude": 40.89402,
+      "longitude": 31.268689,
+      "google_maps": "https://www.google.com/maps?q=40.89402,31.268689",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.89402&mlon=31.268689&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Düzce"
+    },
+    {
+      "il": "Edirne",
+      "latitude": 41.246821,
+      "longitude": 26.604473,
+      "google_maps": "https://www.google.com/maps?q=41.246821,26.604473",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.246821&mlon=26.604473&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Edirne"
+    },
+    {
+      "il": "Elazığ",
+      "latitude": 38.677201,
+      "longitude": 39.426101,
+      "google_maps": "https://www.google.com/maps?q=38.677201,39.426101",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.677201&mlon=39.426101&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Elazığ"
+    },
+    {
+      "il": "Erzincan",
+      "latitude": 39.664643,
+      "longitude": 39.317694,
+      "google_maps": "https://www.google.com/maps?q=39.664643,39.317694",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.664643&mlon=39.317694&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Erzincan"
+    },
+    {
+      "il": "Erzurum",
+      "latitude": 40.054929,
+      "longitude": 41.563184,
+      "google_maps": "https://www.google.com/maps?q=40.054929,41.563184",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.054929&mlon=41.563184&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Erzurum"
+    },
+    {
+      "il": "Eskişehir",
+      "latitude": 39.59881,
+      "longitude": 31.079001,
+      "google_maps": "https://www.google.com/maps?q=39.59881,31.079001",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.59881&mlon=31.079001&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Eskisehir"
+    },
+    {
+      "il": "Gaziantep",
+      "latitude": 37.092501,
+      "longitude": 37.343727,
+      "google_maps": "https://www.google.com/maps?q=37.092501,37.343727",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.092501&mlon=37.343727&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Gaziantep"
+    },
+    {
+      "il": "Giresun",
+      "latitude": 40.574549,
+      "longitude": 38.589773,
+      "google_maps": "https://www.google.com/maps?q=40.574549,38.589773",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.574549&mlon=38.589773&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Giresun"
+    },
+    {
+      "il": "Gümüşhane",
+      "latitude": 40.332577,
+      "longitude": 39.413124,
+      "google_maps": "https://www.google.com/maps?q=40.332577,39.413124",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.332577&mlon=39.413124&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Gümüshane"
+    },
+    {
+      "il": "Hakkari",
+      "latitude": 37.434475,
+      "longitude": 44.108483,
+      "google_maps": "https://www.google.com/maps?q=37.434475,44.108483",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.434475&mlon=44.108483&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Hakkari"
+    },
+    {
+      "il": "Hatay",
+      "latitude": 36.442142,
+      "longitude": 36.256489,
+      "google_maps": "https://www.google.com/maps?q=36.442142,36.256489",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.442142&mlon=36.256489&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Hatay"
+    },
+    {
+      "il": "Isparta",
+      "latitude": 37.922486,
+      "longitude": 30.951491,
+      "google_maps": "https://www.google.com/maps?q=37.922486,30.951491",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.922486&mlon=30.951491&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Isparta"
+    },
+    {
+      "il": "İstanbul",
+      "latitude": 41.148965,
+      "longitude": 28.84715,
+      "google_maps": "https://www.google.com/maps?q=41.148965,28.84715",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.148965&mlon=28.84715&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Istanbul"
+    },
+    {
+      "il": "İzmir",
+      "latitude": 38.484024,
+      "longitude": 27.313602,
+      "google_maps": "https://www.google.com/maps?q=38.484024,27.313602",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.484024&mlon=27.313602&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Izmir"
+    },
+    {
+      "il": "Iğdır",
+      "latitude": 39.90344,
+      "longitude": 43.961416,
+      "google_maps": "https://www.google.com/maps?q=39.90344,43.961416",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.90344&mlon=43.961416&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Iğdır"
+    },
+    {
+      "il": "Kahramanmaraş",
+      "latitude": 37.921979,
+      "longitude": 36.985293,
+      "google_maps": "https://www.google.com/maps?q=37.921979,36.985293",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.921979&mlon=36.985293&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "K.Maras"
+    },
+    {
+      "il": "Karabük",
+      "latitude": 41.166819,
+      "longitude": 32.632403,
+      "google_maps": "https://www.google.com/maps?q=41.166819,32.632403",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.166819&mlon=32.632403&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Karabük"
+    },
+    {
+      "il": "Karaman",
+      "latitude": 37.044653,
+      "longitude": 33.193286,
+      "google_maps": "https://www.google.com/maps?q=37.044653,33.193286",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.044653&mlon=33.193286&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Karaman"
+    },
+    {
+      "il": "Kars",
+      "latitude": 40.473975,
+      "longitude": 43.065455,
+      "google_maps": "https://www.google.com/maps?q=40.473975,43.065455",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.473975&mlon=43.065455&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Kars"
+    },
+    {
+      "il": "Kastamonu",
+      "latitude": 41.490549,
+      "longitude": 33.669967,
+      "google_maps": "https://www.google.com/maps?q=41.490549,33.669967",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.490549&mlon=33.669967&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Kastamonu"
+    },
+    {
+      "il": "Kayseri",
+      "latitude": 38.678251,
+      "longitude": 35.857452,
+      "google_maps": "https://www.google.com/maps?q=38.678251,35.857452",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.678251&mlon=35.857452&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Kayseri"
+    },
+    {
+      "il": "Kilis",
+      "latitude": 36.808379,
+      "longitude": 37.142795,
+      "google_maps": "https://www.google.com/maps?q=36.808379,37.142795",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.808379&mlon=37.142795&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Kilis"
+    },
+    {
+      "il": "Kırıkkale",
+      "latitude": 39.780184,
+      "longitude": 33.697882,
+      "google_maps": "https://www.google.com/maps?q=39.780184,33.697882",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.780184&mlon=33.697882&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Kinkkale"
+    },
+    {
+      "il": "Kırklareli",
+      "latitude": 41.681157,
+      "longitude": 27.44451,
+      "google_maps": "https://www.google.com/maps?q=41.681157,27.44451",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.681157&mlon=27.44451&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Kirklareli"
+    },
+    {
+      "il": "Kırşehir",
+      "latitude": 39.315834,
+      "longitude": 34.167795,
+      "google_maps": "https://www.google.com/maps?q=39.315834,34.167795",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.315834&mlon=34.167795&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Kirsehir"
+    },
+    {
+      "il": "Kocaeli",
+      "latitude": 40.85832,
+      "longitude": 29.894277,
+      "google_maps": "https://www.google.com/maps?q=40.85832,29.894277",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.85832&mlon=29.894277&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Kocaeli"
+    },
+    {
+      "il": "Konya",
+      "latitude": 38.038987,
+      "longitude": 32.639676,
+      "google_maps": "https://www.google.com/maps?q=38.038987,32.639676",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.038987&mlon=32.639676&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Konya"
+    },
+    {
+      "il": "Kütahya",
+      "latitude": 39.272315,
+      "longitude": 29.587315,
+      "google_maps": "https://www.google.com/maps?q=39.272315,29.587315",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.272315&mlon=29.587315&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Kütahya"
+    },
+    {
+      "il": "Malatya",
+      "latitude": 38.513544,
+      "longitude": 38.117817,
+      "google_maps": "https://www.google.com/maps?q=38.513544,38.117817",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.513544&mlon=38.117817&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Malatya"
+    },
+    {
+      "il": "Manisa",
+      "latitude": 38.764531,
+      "longitude": 28.148401,
+      "google_maps": "https://www.google.com/maps?q=38.764531,28.148401",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.764531&mlon=28.148401&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Manisa"
+    },
+    {
+      "il": "Mardin",
+      "latitude": 37.36664,
+      "longitude": 40.899466,
+      "google_maps": "https://www.google.com/maps?q=37.36664,40.899466",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.36664&mlon=40.899466&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Mardin"
+    },
+    {
+      "il": "Mersin",
+      "latitude": 36.692053,
+      "longitude": 33.826876,
+      "google_maps": "https://www.google.com/maps?q=36.692053,33.826876",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.692053&mlon=33.826876&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Mersin"
+    },
+    {
+      "il": "Muğla",
+      "latitude": 37.026125,
+      "longitude": 28.470954,
+      "google_maps": "https://www.google.com/maps?q=37.026125,28.470954",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.026125&mlon=28.470954&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Mugla"
+    },
+    {
+      "il": "Muş",
+      "latitude": 39.014052,
+      "longitude": 41.882884,
+      "google_maps": "https://www.google.com/maps?q=39.014052,41.882884",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.014052&mlon=41.882884&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Mus"
+    },
+    {
+      "il": "Nevşehir",
+      "latitude": 38.810617,
+      "longitude": 34.691373,
+      "google_maps": "https://www.google.com/maps?q=38.810617,34.691373",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.810617&mlon=34.691373&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Nevsehir"
+    },
+    {
+      "il": "Niğde",
+      "latitude": 37.953282,
+      "longitude": 34.738828,
+      "google_maps": "https://www.google.com/maps?q=37.953282,34.738828",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.953282&mlon=34.738828&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Nigde"
+    },
+    {
+      "il": "Ordu",
+      "latitude": 40.787302,
+      "longitude": 37.536356,
+      "google_maps": "https://www.google.com/maps?q=40.787302,37.536356",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.787302&mlon=37.536356&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Ordu"
+    },
+    {
+      "il": "Osmaniye",
+      "latitude": 37.26659,
+      "longitude": 36.247225,
+      "google_maps": "https://www.google.com/maps?q=37.26659,36.247225",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.26659&mlon=36.247225&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Osmaniye"
+    },
+    {
+      "il": "Rize",
+      "latitude": 40.93172,
+      "longitude": 40.868072,
+      "google_maps": "https://www.google.com/maps?q=40.93172,40.868072",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.93172&mlon=40.868072&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Rize"
+    },
+    {
+      "il": "Sakarya",
+      "latitude": 40.739766,
+      "longitude": 30.53896,
+      "google_maps": "https://www.google.com/maps?q=40.739766,30.53896",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.739766&mlon=30.53896&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Sakarya"
+    },
+    {
+      "il": "Samsun",
+      "latitude": 41.212112,
+      "longitude": 36.015651,
+      "google_maps": "https://www.google.com/maps?q=41.212112,36.015651",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.212112&mlon=36.015651&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Samsun"
+    },
+    {
+      "il": "Şanlıurfa",
+      "latitude": 37.250847,
+      "longitude": 39.104346,
+      "google_maps": "https://www.google.com/maps?q=37.250847,39.104346",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.250847&mlon=39.104346&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Sanliurfa"
+    },
+    {
+      "il": "Siirt",
+      "latitude": 37.948905,
+      "longitude": 42.183125,
+      "google_maps": "https://www.google.com/maps?q=37.948905,42.183125",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.948905&mlon=42.183125&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Siirt"
+    },
+    {
+      "il": "Sinop",
+      "latitude": 41.6219,
+      "longitude": 34.884388,
+      "google_maps": "https://www.google.com/maps?q=41.6219,34.884388",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.6219&mlon=34.884388&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Sinop"
+    },
+    {
+      "il": "Şırnak",
+      "latitude": 37.5066,
+      "longitude": 42.614806,
+      "google_maps": "https://www.google.com/maps?q=37.5066,42.614806",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.5066&mlon=42.614806&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Sirnak"
+    },
+    {
+      "il": "Sivas",
+      "latitude": 39.568934,
+      "longitude": 37.317293,
+      "google_maps": "https://www.google.com/maps?q=39.568934,37.317293",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.568934&mlon=37.317293&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Sivas"
+    },
+    {
+      "il": "Tekirdağ",
+      "latitude": 41.111912,
+      "longitude": 27.445,
+      "google_maps": "https://www.google.com/maps?q=41.111912,27.445",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.111912&mlon=27.445&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Tekirdag"
+    },
+    {
+      "il": "Tokat",
+      "latitude": 40.365859,
+      "longitude": 36.604723,
+      "google_maps": "https://www.google.com/maps?q=40.365859,36.604723",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.365859&mlon=36.604723&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Tokat"
+    },
+    {
+      "il": "Trabzon",
+      "latitude": 40.796023,
+      "longitude": 39.817337,
+      "google_maps": "https://www.google.com/maps?q=40.796023,39.817337",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.796023&mlon=39.817337&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Trabzon"
+    },
+    {
+      "il": "Tunceli",
+      "latitude": 39.188606,
+      "longitude": 39.51153,
+      "google_maps": "https://www.google.com/maps?q=39.188606,39.51153",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.188606&mlon=39.51153&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Tunceli"
+    },
+    {
+      "il": "Uşak",
+      "latitude": 38.535057,
+      "longitude": 29.361579,
+      "google_maps": "https://www.google.com/maps?q=38.535057,29.361579",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.535057&mlon=29.361579&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Usak"
+    },
+    {
+      "il": "Van",
+      "latitude": 38.475798,
+      "longitude": 43.638132,
+      "google_maps": "https://www.google.com/maps?q=38.475798,43.638132",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.475798&mlon=43.638132&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Van"
+    },
+    {
+      "il": "Yalova",
+      "latitude": 40.58555,
+      "longitude": 29.118103,
+      "google_maps": "https://www.google.com/maps?q=40.58555,29.118103",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.58555&mlon=29.118103&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Yalova"
+    },
+    {
+      "il": "Yozgat",
+      "latitude": 39.662262,
+      "longitude": 35.252045,
+      "google_maps": "https://www.google.com/maps?q=39.662262,35.252045",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.662262&mlon=35.252045&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Yozgat"
+    },
+    {
+      "il": "Zonguldak",
+      "latitude": 41.251969,
+      "longitude": 31.840146,
+      "google_maps": "https://www.google.com/maps?q=41.251969,31.840146",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.251969&mlon=31.840146&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Zinguldak"
+    },
+    {
+      "il": "Çanakkale",
+      "latitude": 40.056615,
+      "longitude": 26.751131,
+      "google_maps": "https://www.google.com/maps?q=40.056615,26.751131",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.056615&mlon=26.751131&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Çanakkale"
+    },
+    {
+      "il": "Çankırı",
+      "latitude": 40.68989,
+      "longitude": 33.426159,
+      "google_maps": "https://www.google.com/maps?q=40.68989,33.426159",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.68989&mlon=33.426159&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Çankiri"
+    },
+    {
+      "il": "Çorum",
+      "latitude": 40.566271,
+      "longitude": 34.662024,
+      "google_maps": "https://www.google.com/maps?q=40.566271,34.662024",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.566271&mlon=34.662024&zoom=10",
+      "kaynak": "GADM 4.1 — Poligon Centroid",
+      "il_en": "Çorum"
+    }
+  ]
+}
