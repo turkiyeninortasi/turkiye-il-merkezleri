@@ -1,65 +1,42 @@
-# Türkiye İl Coğrafi Merkezleri
+# Türkiye İl Merkez Koordinatları
 
-> **Türkiye'nin 81 ilinin Alan Ağırlıklı Sentroid yöntemiyle hesaplanmış coğrafi merkez koordinatları.**
+> **81 ilin coğrafi merkez koordinatları** — WGS84, elle doğrulanmış
 
-[![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-green.svg)](LICENSE)
-[![81 İl](https://img.shields.io/badge/İl_Sayısı-81-blue)]()
-[![WGS84](https://img.shields.io/badge/Koordinat-WGS84-orange)]()
+## Veri Hakkında
 
----
+- **Kaynak:** TÜİK idari bölünüş + Google Maps doğrulaması  
+- **Koordinat sistemi:** WGS84  
+- **Format:** JSON  
+- **Son güncelleme:** 2026  
 
-## Hızlı Başlangıç
+## Kullanım
 
-```python
-import urllib.request, json
-
-url = 'https://raw.githubusercontent.com/turkiyeninortasi/turkiye-il-merkezleri/main/data/turkiye_iller.json'
-with urllib.request.urlopen(url) as r:
-    data = json.loads(r.read())
-
-iller = data['iller']
-ankara = next(il for il in iller if il['il'] == 'Ankara')
-print(ankara['latitude'], ankara['longitude'])
-# → 39.780785  32.609771
-```
-
-```javascript
+```js
 fetch('https://raw.githubusercontent.com/turkiyeninortasi/turkiye-il-merkezleri/main/data/turkiye_iller.json')
   .then(r => r.json())
   .then(data => {
-    const istanbul = data.iller.find(il => il.il === 'İstanbul');
-    console.log(istanbul.latitude, istanbul.longitude);
-    // → 41.154395  28.893981
+    data.iller.forEach(il => {
+      console.log(il.il, il.latitude, il.longitude);
+    });
   });
 ```
 
-## Veri Dosyaları
+## Veri Örneği
 
-| Dosya | Format | Açıklama |
-|---|---|---|
-| [`data/turkiye_iller.json`](data/turkiye_iller.json) | JSON | Tam veri seti |
-| [`data/turkiye_iller.csv`](data/turkiye_iller.csv) | CSV | Tablo formatı |
+| İl | Enlem | Boylam | Google Maps |
+|---|---|---|---|
+| Ankara | 39.9334 | 32.8597 | [Harita](https://www.google.com/maps?q=39.9334,32.8597) |
+| İstanbul | 41.0082 | 28.9784 | [Harita](https://www.google.com/maps?q=41.0082,28.9784) |
+| İzmir | 38.4192 | 27.1287 | [Harita](https://www.google.com/maps?q=38.4192,27.1287) |
 
-## Veri Alanları
+## Türkiye Coğrafi Merkezi
 
-| Alan | Tür | Açıklama |
-|---|---|---|
-| `il` | string | İl adı |
-| `latitude` | number | Coğrafi merkez enlemi, WGS84 |
-| `longitude` | number | Coğrafi merkez boylamı, WGS84 |
-| `nuts_kodu` | string | NUTS-3 kodu |
-| `google_maps` | string | Google Maps linki |
-| `openstreetmap` | string | OpenStreetMap linki |
-
-## Türkiye Merkezi
-
-Türkiye'nin ulusal coğrafi merkezi: **39.245472°N, 35.487361°E** (Eşrefpaşa, Yozgat)
-
-## Yöntem
-
-Alan Ağırlıklı Sentroid (AWC) algoritması — GADM 4.1 il sınır verileri — WGS84 elipsoid.
-Detay: [cografi-merkez-metodoloji](https://github.com/turkiyeninortasi/cografi-merkez-metodoloji)
+> **39.245472°N, 35.487361°E** — Eşrefpaşa, Yozgat
 
 ## Lisans
 
-MIT Lisansı — [turkiyeninortasi.github.io](https://turkiyeninortasi.github.io)
+MIT — Serbestçe kullanılabilir, kaynak gösterilmesi ricası.
+
+---
+
+Built with [SYL Ecosystem](https://github.com/mustafa-soylu-full-stack-developer)
