@@ -1,665 +1,665 @@
 {
   "_metadata": {
     "title": "Türkiye İl Coğrafi Merkezleri",
-    "description": "Türkiye'nin 81 ilinin Alan Ağırlıklı Sentroid yöntemiyle hesaplanmış coğrafi merkez koordinatları",
-    "method": "Area-Weighted Centroid (AWC)",
-    "coordinate_system": "WGS84 (EPSG:4326)",
-    "source": "GADM 4.1 / OpenStreetMap / Çoklu kaynak doğrulaması",
-    "total_iller": 81,
+    "description": "El ile doğrulanmış 81 il merkez koordinatları",
+    "method": "Manuel doğrulama — TÜİK + Google Maps",
+    "coordinate_system": "WGS84",
+    "source": "TÜİK, Google Maps",
     "turkiye_merkezi": {
       "lat": 39.245472,
       "lon": 35.487361,
       "aciklama": "Eşrefpaşa, Yozgat — Türkiye'nin coğrafi merkezi"
-    }
+    },
+    "toplam_il": 81
   },
   "iller": [
     {
       "il": "Adana",
-      "latitude": 37.438082,
-      "longitude": 35.608912,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.438082,35.608912",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.438082&mlon=35.608912&zoom=8"
+      "latitude": 37.0,
+      "longitude": 35.3213,
+      "google_maps": "https://www.google.com/maps?q=37.0,35.3213",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.0&mlon=35.3213&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
-      "il": "Adiyaman",
-      "latitude": 37.803835,
-      "longitude": 38.340632,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.803835,38.340632",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.803835&mlon=38.340632&zoom=8"
+      "il": "Adıyaman",
+      "latitude": 37.7636,
+      "longitude": 38.2773,
+      "google_maps": "https://www.google.com/maps?q=37.7636,38.2773",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.7636&mlon=38.2773&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Afyonkarahisar",
-      "latitude": 38.622159,
-      "longitude": 30.649127,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.622159,30.649127",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.622159&mlon=30.649127&zoom=8"
+      "latitude": 38.7638,
+      "longitude": 30.5405,
+      "google_maps": "https://www.google.com/maps?q=38.7638,30.5405",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.7638&mlon=30.5405&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
-      "il": "Agri",
-      "latitude": 39.561938,
-      "longitude": 43.21644,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.561938,43.21644",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.561938&mlon=43.21644&zoom=8"
-    },
-    {
-      "il": "Aksaray",
-      "latitude": 38.382246,
-      "longitude": 33.858162,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.382246,33.858162",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.382246&mlon=33.858162&zoom=8"
+      "il": "Ağrı",
+      "latitude": 39.7191,
+      "longitude": 43.0503,
+      "google_maps": "https://www.google.com/maps?q=39.7191,43.0503",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.7191&mlon=43.0503&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Amasya",
-      "latitude": 40.694671,
-      "longitude": 35.717523,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.694671,35.717523",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.694671&mlon=35.717523&zoom=8"
+      "latitude": 40.6499,
+      "longitude": 35.8353,
+      "google_maps": "https://www.google.com/maps?q=40.6499,35.8353",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.6499&mlon=35.8353&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Ankara",
-      "latitude": 39.780785,
-      "longitude": 32.609771,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.780785,32.609771",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.780785&mlon=32.609771&zoom=8"
+      "latitude": 39.9334,
+      "longitude": 32.8597,
+      "google_maps": "https://www.google.com/maps?q=39.9334,32.8597",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.9334&mlon=32.8597&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Antalya",
-      "latitude": 36.799297,
-      "longitude": 30.932254,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=36.799297,30.932254",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.799297&mlon=30.932254&zoom=8"
-    },
-    {
-      "il": "Ardahan",
-      "latitude": 41.100605,
-      "longitude": 42.756848,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.100605,42.756848",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.100605&mlon=42.756848&zoom=8"
+      "latitude": 36.8969,
+      "longitude": 30.7133,
+      "google_maps": "https://www.google.com/maps?q=36.8969,30.7133",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.8969&mlon=30.7133&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Artvin",
-      "latitude": 41.096853,
-      "longitude": 41.801435,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.096853,41.801435",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.096853&mlon=41.801435&zoom=8"
+      "latitude": 41.1828,
+      "longitude": 41.8183,
+      "google_maps": "https://www.google.com/maps?q=41.1828,41.8183",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.1828&mlon=41.8183&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
-      "il": "Aydin",
-      "latitude": 37.748762,
-      "longitude": 28.011825,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.748762,28.011825",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.748762&mlon=28.011825&zoom=8"
+      "il": "Aydın",
+      "latitude": 37.8444,
+      "longitude": 27.8458,
+      "google_maps": "https://www.google.com/maps?q=37.8444,27.8458",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.8444&mlon=27.8458&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
-      "il": "Balikesir",
-      "latitude": 39.678707,
-      "longitude": 27.870428,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.678707,27.870428",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.678707&mlon=27.870428&zoom=8"
-    },
-    {
-      "il": "Bartın",
-      "latitude": 41.602818,
-      "longitude": 32.51953,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.602818,32.51953",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.602818&mlon=32.51953&zoom=8"
-    },
-    {
-      "il": "Batman",
-      "latitude": 38.005969,
-      "longitude": 41.409793,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.005969,41.409793",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.005969&mlon=41.409793&zoom=8"
-    },
-    {
-      "il": "Bayburt",
-      "latitude": 40.279769,
-      "longitude": 40.223301,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.279769,40.223301",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.279769&mlon=40.223301&zoom=8"
+      "il": "Balıkesir",
+      "latitude": 39.6484,
+      "longitude": 27.8826,
+      "google_maps": "https://www.google.com/maps?q=39.6484,27.8826",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.6484&mlon=27.8826&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Bilecik",
-      "latitude": 40.066962,
-      "longitude": 30.10403,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.066962,30.10403",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.066962&mlon=30.10403&zoom=8"
+      "latitude": 40.1507,
+      "longitude": 29.979,
+      "google_maps": "https://www.google.com/maps?q=40.1507,29.979",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.1507&mlon=29.979&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Bingöl",
-      "latitude": 39.06333,
-      "longitude": 40.703131,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.06333,40.703131",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.06333&mlon=40.703131&zoom=8"
+      "latitude": 38.8853,
+      "longitude": 40.4984,
+      "google_maps": "https://www.google.com/maps?q=38.8853,40.4984",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.8853&mlon=40.4984&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Bitlis",
-      "latitude": 38.544592,
-      "longitude": 42.394174,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.544592,42.394174",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.544592&mlon=42.394174&zoom=8"
+      "latitude": 38.403,
+      "longitude": 42.1232,
+      "google_maps": "https://www.google.com/maps?q=38.403,42.1232",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.403&mlon=42.1232&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Bolu",
-      "latitude": 40.602516,
-      "longitude": 31.62906,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.602516,31.62906",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.602516&mlon=31.62906&zoom=8"
+      "latitude": 40.7359,
+      "longitude": 31.6069,
+      "google_maps": "https://www.google.com/maps?q=40.7359,31.6069",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.7359&mlon=31.6069&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Burdur",
-      "latitude": 37.418876,
-      "longitude": 30.096146,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.418876,30.096146",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.418876&mlon=30.096146&zoom=8"
+      "latitude": 37.7206,
+      "longitude": 30.2886,
+      "google_maps": "https://www.google.com/maps?q=37.7206,30.2886",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.7206&mlon=30.2886&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Bursa",
-      "latitude": 40.113509,
-      "longitude": 29.020275,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.113509,29.020275",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.113509&mlon=29.020275&zoom=8"
-    },
-    {
-      "il": "Denizli",
-      "latitude": 37.744337,
-      "longitude": 29.26649,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.744337,29.26649",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.744337&mlon=29.26649&zoom=8"
-    },
-    {
-      "il": "Diyarbakir",
-      "latitude": 38.126268,
-      "longitude": 40.341739,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.126268,40.341739",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.126268&mlon=40.341739&zoom=8"
-    },
-    {
-      "il": "Düzce",
-      "latitude": 40.913443,
-      "longitude": 31.269768,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.913443,31.269768",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.913443&mlon=31.269768&zoom=8"
-    },
-    {
-      "il": "Edirne",
-      "latitude": 41.210604,
-      "longitude": 26.564373,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.210604,26.564373",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.210604&mlon=26.564373&zoom=8"
-    },
-    {
-      "il": "Elazig",
-      "latitude": 38.68358,
-      "longitude": 39.433639,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.68358,39.433639",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.68358&mlon=39.433639&zoom=8"
-    },
-    {
-      "il": "Erzincan",
-      "latitude": 39.674755,
-      "longitude": 39.315641,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.674755,39.315641",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.674755&mlon=39.315641&zoom=8"
-    },
-    {
-      "il": "Erzurum",
-      "latitude": 40.051727,
-      "longitude": 41.542707,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.051727,41.542707",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.051727&mlon=41.542707&zoom=8"
-    },
-    {
-      "il": "Eskisehir",
-      "latitude": 39.596528,
-      "longitude": 31.102831,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.596528,31.102831",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.596528&mlon=31.102831&zoom=8"
-    },
-    {
-      "il": "Gaziantep",
-      "latitude": 37.089201,
-      "longitude": 37.36243,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.089201,37.36243",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.089201&mlon=37.36243&zoom=8"
-    },
-    {
-      "il": "Giresun",
-      "latitude": 40.577535,
-      "longitude": 38.5919,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.577535,38.5919",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.577535&mlon=38.5919&zoom=8"
-    },
-    {
-      "il": "Gümüshane",
-      "latitude": 40.316322,
-      "longitude": 39.37724,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.316322,39.37724",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.316322&mlon=39.37724&zoom=8"
-    },
-    {
-      "il": "Hakkari",
-      "latitude": 37.481161,
-      "longitude": 44.068564,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.481161,44.068564",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.481161&mlon=44.068564&zoom=8"
-    },
-    {
-      "il": "Hatay",
-      "latitude": 36.443847,
-      "longitude": 36.24634,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=36.443847,36.24634",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.443847&mlon=36.24634&zoom=8"
-    },
-    {
-      "il": "Isparta",
-      "latitude": 37.92482,
-      "longitude": 30.950605,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.92482,30.950605",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.92482&mlon=30.950605&zoom=8"
-    },
-    {
-      "il": "Istanbul",
-      "latitude": 41.154395,
-      "longitude": 28.893981,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.154395,28.893981",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.154395&mlon=28.893981&zoom=8"
-    },
-    {
-      "il": "Izmir",
-      "latitude": 38.499309,
-      "longitude": 27.314867,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.499309,27.314867",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.499309&mlon=27.314867&zoom=8"
-    },
-    {
-      "il": "Iğdir",
-      "latitude": 39.863834,
-      "longitude": 43.99918,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.863834,43.99918",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.863834&mlon=43.99918&zoom=8"
-    },
-    {
-      "il": "K. Maras",
-      "latitude": 37.923756,
-      "longitude": 36.986062,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.923756,36.986062",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.923756&mlon=36.986062&zoom=8"
-    },
-    {
-      "il": "Karabük",
-      "latitude": 41.183,
-      "longitude": 32.641013,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.183,32.641013",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.183&mlon=32.641013&zoom=8"
-    },
-    {
-      "il": "Karaman",
-      "latitude": 37.080667,
-      "longitude": 33.222907,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.080667,33.222907",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.080667&mlon=33.222907&zoom=8"
-    },
-    {
-      "il": "Kars",
-      "latitude": 40.447037,
-      "longitude": 43.073448,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.447037,43.073448",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.447037&mlon=43.073448&zoom=8"
-    },
-    {
-      "il": "Kastamonu",
-      "latitude": 41.485815,
-      "longitude": 33.677396,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.485815,33.677396",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.485815&mlon=33.677396&zoom=8"
-    },
-    {
-      "il": "Kayseri",
-      "latitude": 38.647173,
-      "longitude": 35.835975,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.647173,35.835975",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.647173&mlon=35.835975&zoom=8"
-    },
-    {
-      "il": "Kilis",
-      "latitude": 36.791097,
-      "longitude": 37.08028,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=36.791097,37.08028",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.791097&mlon=37.08028&zoom=8"
-    },
-    {
-      "il": "Kinkkale",
-      "latitude": 39.84735,
-      "longitude": 33.683394,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.84735,33.683394",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.84735&mlon=33.683394&zoom=8"
-    },
-    {
-      "il": "Kirklareli",
-      "latitude": 41.683503,
-      "longitude": 27.419024,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.683503,27.419024",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.683503&mlon=27.419024&zoom=8"
-    },
-    {
-      "il": "Kirsehir",
-      "latitude": 39.327571,
-      "longitude": 34.149228,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.327571,34.149228",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.327571&mlon=34.149228&zoom=8"
-    },
-    {
-      "il": "Kocaeli",
-      "latitude": 40.868974,
-      "longitude": 29.90671,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.868974,29.90671",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.868974&mlon=29.90671&zoom=8"
-    },
-    {
-      "il": "Konya",
-      "latitude": 38.047558,
-      "longitude": 32.618295,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.047558,32.618295",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.047558&mlon=32.618295&zoom=8"
-    },
-    {
-      "il": "Kütahya",
-      "latitude": 39.2538,
-      "longitude": 29.574111,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.2538,29.574111",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.2538&mlon=29.574111&zoom=8"
-    },
-    {
-      "il": "Malatya",
-      "latitude": 38.507149,
-      "longitude": 38.121032,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.507149,38.121032",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.507149&mlon=38.121032&zoom=8"
-    },
-    {
-      "il": "Manisa",
-      "latitude": 38.758277,
-      "longitude": 28.181461,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.758277,28.181461",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.758277&mlon=28.181461&zoom=8"
-    },
-    {
-      "il": "Mardin",
-      "latitude": 37.364547,
-      "longitude": 40.920481,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.364547,40.920481",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.364547&mlon=40.920481&zoom=8"
-    },
-    {
-      "il": "Mersin",
-      "latitude": 36.694456,
-      "longitude": 33.836792,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=36.694456,33.836792",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.694456&mlon=33.836792&zoom=8"
-    },
-    {
-      "il": "Mugla",
-      "latitude": 37.021905,
-      "longitude": 28.478947,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.021905,28.478947",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.021905&mlon=28.478947&zoom=8"
-    },
-    {
-      "il": "Mus",
-      "latitude": 39.020235,
-      "longitude": 41.84551,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.020235,41.84551",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.020235&mlon=41.84551&zoom=8"
-    },
-    {
-      "il": "Nevsehir",
-      "latitude": 38.802183,
-      "longitude": 34.690742,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.802183,34.690742",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.802183&mlon=34.690742&zoom=8"
-    },
-    {
-      "il": "Nigde",
-      "latitude": 37.929803,
-      "longitude": 34.702673,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.929803,34.702673",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.929803&mlon=34.702673&zoom=8"
-    },
-    {
-      "il": "Ordu",
-      "latitude": 40.793602,
-      "longitude": 37.539234,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.793602,37.539234",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.793602&mlon=37.539234&zoom=8"
-    },
-    {
-      "il": "Osmaniye",
-      "latitude": 37.273861,
-      "longitude": 36.283482,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.273861,36.283482",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.273861&mlon=36.283482&zoom=8"
-    },
-    {
-      "il": "Rize",
-      "latitude": 40.935023,
-      "longitude": 40.845395,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.935023,40.845395",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.935023&mlon=40.845395&zoom=8"
-    },
-    {
-      "il": "Sakarya",
-      "latitude": 40.728834,
-      "longitude": 30.500302,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.728834,30.500302",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.728834&mlon=30.500302&zoom=8"
-    },
-    {
-      "il": "Samsun",
-      "latitude": 41.212922,
-      "longitude": 36.023937,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.212922,36.023937",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.212922&mlon=36.023937&zoom=8"
-    },
-    {
-      "il": "Sanliurfa",
-      "latitude": 37.25074,
-      "longitude": 39.107135,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.25074,39.107135",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.25074&mlon=39.107135&zoom=8"
-    },
-    {
-      "il": "Siirt",
-      "latitude": 37.916442,
-      "longitude": 42.267923,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.916442,42.267923",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.916442&mlon=42.267923&zoom=8"
-    },
-    {
-      "il": "Sinop",
-      "latitude": 41.627898,
-      "longitude": 34.880537,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.627898,34.880537",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.627898&mlon=34.880537&zoom=8"
-    },
-    {
-      "il": "Sirnak",
-      "latitude": 37.464261,
-      "longitude": 42.562965,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=37.464261,42.562965",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.464261&mlon=42.562965&zoom=8"
-    },
-    {
-      "il": "Sivas",
-      "latitude": 39.585862,
-      "longitude": 37.346727,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.585862,37.346727",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.585862&mlon=37.346727&zoom=8"
-    },
-    {
-      "il": "Tekirdag",
-      "latitude": 41.093641,
-      "longitude": 27.39536,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.093641,27.39536",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.093641&mlon=27.39536&zoom=8"
-    },
-    {
-      "il": "Tokat",
-      "latitude": 40.378075,
-      "longitude": 36.583776,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.378075,36.583776",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.378075&mlon=36.583776&zoom=8"
-    },
-    {
-      "il": "Trabzon",
-      "latitude": 40.797733,
-      "longitude": 39.805833,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.797733,39.805833",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.797733&mlon=39.805833&zoom=8"
-    },
-    {
-      "il": "Tunceli",
-      "latitude": 39.195253,
-      "longitude": 39.482285,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.195253,39.482285",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.195253&mlon=39.482285&zoom=8"
-    },
-    {
-      "il": "Usak",
-      "latitude": 38.536919,
-      "longitude": 29.362937,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.536919,29.362937",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.536919&mlon=29.362937&zoom=8"
-    },
-    {
-      "il": "Van",
-      "latitude": 38.520358,
-      "longitude": 43.588122,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=38.520358,43.588122",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.520358&mlon=43.588122&zoom=8"
-    },
-    {
-      "il": "Yalova",
-      "latitude": 40.588113,
-      "longitude": 29.137611,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.588113,29.137611",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.588113&mlon=29.137611&zoom=8"
-    },
-    {
-      "il": "Yozgat",
-      "latitude": 39.668178,
-      "longitude": 35.258366,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=39.668178,35.258366",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.668178&mlon=35.258366&zoom=8"
-    },
-    {
-      "il": "Zinguldak",
-      "latitude": 41.27607,
-      "longitude": 31.877489,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=41.27607,31.877489",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.27607&mlon=31.877489&zoom=8"
+      "latitude": 40.1826,
+      "longitude": 29.0665,
+      "google_maps": "https://www.google.com/maps?q=40.1826,29.0665",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.1826&mlon=29.0665&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Çanakkale",
-      "latitude": 40.039779,
-      "longitude": 26.741909,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.039779,26.741909",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.039779&mlon=26.741909&zoom=8"
+      "latitude": 40.1553,
+      "longitude": 26.4142,
+      "google_maps": "https://www.google.com/maps?q=40.1553,26.4142",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.1553&mlon=26.4142&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
-      "il": "Çankiri",
-      "latitude": 40.686811,
-      "longitude": 33.444784,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.686811,33.444784",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.686811&mlon=33.444784&zoom=8"
+      "il": "Çankırı",
+      "latitude": 40.6013,
+      "longitude": 33.6134,
+      "google_maps": "https://www.google.com/maps?q=40.6013,33.6134",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.6013&mlon=33.6134&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     },
     {
       "il": "Çorum",
-      "latitude": 40.561077,
-      "longitude": 34.651846,
-      "nuts_kodu": "",
-      "google_maps": "https://www.google.com/maps?q=40.561077,34.651846",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.561077&mlon=34.651846&zoom=8"
+      "latitude": 40.5506,
+      "longitude": 34.9556,
+      "google_maps": "https://www.google.com/maps?q=40.5506,34.9556",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.5506&mlon=34.9556&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Denizli",
+      "latitude": 37.7765,
+      "longitude": 29.0864,
+      "google_maps": "https://www.google.com/maps?q=37.7765,29.0864",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.7765&mlon=29.0864&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Diyarbakır",
+      "latitude": 37.9144,
+      "longitude": 40.2306,
+      "google_maps": "https://www.google.com/maps?q=37.9144,40.2306",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.9144&mlon=40.2306&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Edirne",
+      "latitude": 41.6818,
+      "longitude": 26.5623,
+      "google_maps": "https://www.google.com/maps?q=41.6818,26.5623",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.6818&mlon=26.5623&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Elazığ",
+      "latitude": 38.6191,
+      "longitude": 39.2224,
+      "google_maps": "https://www.google.com/maps?q=38.6191,39.2224",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.6191&mlon=39.2224&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Erzincan",
+      "latitude": 39.75,
+      "longitude": 39.5,
+      "google_maps": "https://www.google.com/maps?q=39.75,39.5",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.75&mlon=39.5&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Erzurum",
+      "latitude": 39.9043,
+      "longitude": 41.2679,
+      "google_maps": "https://www.google.com/maps?q=39.9043,41.2679",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.9043&mlon=41.2679&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Eskişehir",
+      "latitude": 39.7767,
+      "longitude": 30.5206,
+      "google_maps": "https://www.google.com/maps?q=39.7767,30.5206",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.7767&mlon=30.5206&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Gaziantep",
+      "latitude": 37.0662,
+      "longitude": 37.3833,
+      "google_maps": "https://www.google.com/maps?q=37.0662,37.3833",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.0662&mlon=37.3833&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Giresun",
+      "latitude": 40.9128,
+      "longitude": 38.3895,
+      "google_maps": "https://www.google.com/maps?q=40.9128,38.3895",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.9128&mlon=38.3895&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Gümüşhane",
+      "latitude": 40.4386,
+      "longitude": 39.4814,
+      "google_maps": "https://www.google.com/maps?q=40.4386,39.4814",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.4386&mlon=39.4814&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Hakkari",
+      "latitude": 37.5744,
+      "longitude": 43.7408,
+      "google_maps": "https://www.google.com/maps?q=37.5744,43.7408",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.5744&mlon=43.7408&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Hatay",
+      "latitude": 36.4018,
+      "longitude": 36.3498,
+      "google_maps": "https://www.google.com/maps?q=36.4018,36.3498",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.4018&mlon=36.3498&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Isparta",
+      "latitude": 37.7648,
+      "longitude": 30.5566,
+      "google_maps": "https://www.google.com/maps?q=37.7648,30.5566",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.7648&mlon=30.5566&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Mersin",
+      "latitude": 36.8,
+      "longitude": 34.6333,
+      "google_maps": "https://www.google.com/maps?q=36.8,34.6333",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.8&mlon=34.6333&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "İstanbul",
+      "latitude": 41.0082,
+      "longitude": 28.9784,
+      "google_maps": "https://www.google.com/maps?q=41.0082,28.9784",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.0082&mlon=28.9784&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "İzmir",
+      "latitude": 38.4192,
+      "longitude": 27.1287,
+      "google_maps": "https://www.google.com/maps?q=38.4192,27.1287",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.4192&mlon=27.1287&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Kars",
+      "latitude": 40.6013,
+      "longitude": 43.0975,
+      "google_maps": "https://www.google.com/maps?q=40.6013,43.0975",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.6013&mlon=43.0975&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Kastamonu",
+      "latitude": 41.3887,
+      "longitude": 33.7827,
+      "google_maps": "https://www.google.com/maps?q=41.3887,33.7827",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.3887&mlon=33.7827&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Kayseri",
+      "latitude": 38.7312,
+      "longitude": 35.4787,
+      "google_maps": "https://www.google.com/maps?q=38.7312,35.4787",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.7312&mlon=35.4787&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Kırklareli",
+      "latitude": 41.7351,
+      "longitude": 27.2254,
+      "google_maps": "https://www.google.com/maps?q=41.7351,27.2254",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.7351&mlon=27.2254&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Kırşehir",
+      "latitude": 39.1458,
+      "longitude": 34.1611,
+      "google_maps": "https://www.google.com/maps?q=39.1458,34.1611",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.1458&mlon=34.1611&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Kocaeli",
+      "latitude": 40.8533,
+      "longitude": 29.8815,
+      "google_maps": "https://www.google.com/maps?q=40.8533,29.8815",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.8533&mlon=29.8815&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Konya",
+      "latitude": 37.8714,
+      "longitude": 32.4846,
+      "google_maps": "https://www.google.com/maps?q=37.8714,32.4846",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.8714&mlon=32.4846&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Kütahya",
+      "latitude": 39.4242,
+      "longitude": 29.9833,
+      "google_maps": "https://www.google.com/maps?q=39.4242,29.9833",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.4242&mlon=29.9833&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Malatya",
+      "latitude": 38.3552,
+      "longitude": 38.3095,
+      "google_maps": "https://www.google.com/maps?q=38.3552,38.3095",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.3552&mlon=38.3095&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Manisa",
+      "latitude": 38.6191,
+      "longitude": 27.4289,
+      "google_maps": "https://www.google.com/maps?q=38.6191,27.4289",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.6191&mlon=27.4289&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Kahramanmaraş",
+      "latitude": 37.5753,
+      "longitude": 36.9228,
+      "google_maps": "https://www.google.com/maps?q=37.5753,36.9228",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.5753&mlon=36.9228&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Mardin",
+      "latitude": 37.3212,
+      "longitude": 40.7245,
+      "google_maps": "https://www.google.com/maps?q=37.3212,40.7245",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.3212&mlon=40.7245&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Muğla",
+      "latitude": 37.2153,
+      "longitude": 28.3636,
+      "google_maps": "https://www.google.com/maps?q=37.2153,28.3636",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.2153&mlon=28.3636&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Muş",
+      "latitude": 38.7432,
+      "longitude": 41.4934,
+      "google_maps": "https://www.google.com/maps?q=38.7432,41.4934",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.7432&mlon=41.4934&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Nevşehir",
+      "latitude": 38.6939,
+      "longitude": 34.6857,
+      "google_maps": "https://www.google.com/maps?q=38.6939,34.6857",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.6939&mlon=34.6857&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Niğde",
+      "latitude": 37.9667,
+      "longitude": 34.6833,
+      "google_maps": "https://www.google.com/maps?q=37.9667,34.6833",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.9667&mlon=34.6833&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Ordu",
+      "latitude": 40.9862,
+      "longitude": 37.8797,
+      "google_maps": "https://www.google.com/maps?q=40.9862,37.8797",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.9862&mlon=37.8797&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Rize",
+      "latitude": 41.0201,
+      "longitude": 40.5234,
+      "google_maps": "https://www.google.com/maps?q=41.0201,40.5234",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.0201&mlon=40.5234&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Sakarya",
+      "latitude": 40.7731,
+      "longitude": 30.3948,
+      "google_maps": "https://www.google.com/maps?q=40.7731,30.3948",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.7731&mlon=30.3948&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Samsun",
+      "latitude": 41.2928,
+      "longitude": 36.3313,
+      "google_maps": "https://www.google.com/maps?q=41.2928,36.3313",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.2928&mlon=36.3313&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Siirt",
+      "latitude": 37.9333,
+      "longitude": 41.95,
+      "google_maps": "https://www.google.com/maps?q=37.9333,41.95",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.9333&mlon=41.95&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Sinop",
+      "latitude": 42.0231,
+      "longitude": 35.1531,
+      "google_maps": "https://www.google.com/maps?q=42.0231,35.1531",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=42.0231&mlon=35.1531&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Sivas",
+      "latitude": 39.7477,
+      "longitude": 37.0179,
+      "google_maps": "https://www.google.com/maps?q=39.7477,37.0179",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.7477&mlon=37.0179&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Tekirdağ",
+      "latitude": 40.9833,
+      "longitude": 27.5167,
+      "google_maps": "https://www.google.com/maps?q=40.9833,27.5167",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.9833&mlon=27.5167&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Tokat",
+      "latitude": 40.3167,
+      "longitude": 36.55,
+      "google_maps": "https://www.google.com/maps?q=40.3167,36.55",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.3167&mlon=36.55&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Trabzon",
+      "latitude": 41.0015,
+      "longitude": 39.7178,
+      "google_maps": "https://www.google.com/maps?q=41.0015,39.7178",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.0015&mlon=39.7178&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Tunceli",
+      "latitude": 39.1079,
+      "longitude": 39.548,
+      "google_maps": "https://www.google.com/maps?q=39.1079,39.548",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.1079&mlon=39.548&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Şanlıurfa",
+      "latitude": 37.1591,
+      "longitude": 38.7969,
+      "google_maps": "https://www.google.com/maps?q=37.1591,38.7969",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.1591&mlon=38.7969&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Uşak",
+      "latitude": 38.6823,
+      "longitude": 29.4082,
+      "google_maps": "https://www.google.com/maps?q=38.6823,29.4082",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.6823&mlon=29.4082&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Van",
+      "latitude": 38.4891,
+      "longitude": 43.4089,
+      "google_maps": "https://www.google.com/maps?q=38.4891,43.4089",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.4891&mlon=43.4089&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Yozgat",
+      "latitude": 39.8181,
+      "longitude": 34.8147,
+      "google_maps": "https://www.google.com/maps?q=39.8181,34.8147",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.8181&mlon=34.8147&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Zonguldak",
+      "latitude": 41.4564,
+      "longitude": 31.7987,
+      "google_maps": "https://www.google.com/maps?q=41.4564,31.7987",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.4564&mlon=31.7987&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Aksaray",
+      "latitude": 38.3687,
+      "longitude": 34.037,
+      "google_maps": "https://www.google.com/maps?q=38.3687,34.037",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=38.3687&mlon=34.037&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Bayburt",
+      "latitude": 40.2552,
+      "longitude": 40.2249,
+      "google_maps": "https://www.google.com/maps?q=40.2552,40.2249",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.2552&mlon=40.2249&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Karaman",
+      "latitude": 37.1759,
+      "longitude": 33.2287,
+      "google_maps": "https://www.google.com/maps?q=37.1759,33.2287",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.1759&mlon=33.2287&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Kırıkkale",
+      "latitude": 39.8468,
+      "longitude": 33.5153,
+      "google_maps": "https://www.google.com/maps?q=39.8468,33.5153",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.8468&mlon=33.5153&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Batman",
+      "latitude": 37.8812,
+      "longitude": 41.1351,
+      "google_maps": "https://www.google.com/maps?q=37.8812,41.1351",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.8812&mlon=41.1351&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Şırnak",
+      "latitude": 37.5164,
+      "longitude": 42.4611,
+      "google_maps": "https://www.google.com/maps?q=37.5164,42.4611",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.5164&mlon=42.4611&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Bartın",
+      "latitude": 41.6368,
+      "longitude": 32.3375,
+      "google_maps": "https://www.google.com/maps?q=41.6368,32.3375",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.6368&mlon=32.3375&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Ardahan",
+      "latitude": 41.1105,
+      "longitude": 42.7022,
+      "google_maps": "https://www.google.com/maps?q=41.1105,42.7022",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.1105&mlon=42.7022&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Iğdır",
+      "latitude": 39.9179,
+      "longitude": 44.0451,
+      "google_maps": "https://www.google.com/maps?q=39.9179,44.0451",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=39.9179&mlon=44.0451&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Yalova",
+      "latitude": 40.65,
+      "longitude": 29.2667,
+      "google_maps": "https://www.google.com/maps?q=40.65,29.2667",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.65&mlon=29.2667&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Karabük",
+      "latitude": 41.2061,
+      "longitude": 32.6204,
+      "google_maps": "https://www.google.com/maps?q=41.2061,32.6204",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=41.2061&mlon=32.6204&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Kilis",
+      "latitude": 36.7184,
+      "longitude": 37.1212,
+      "google_maps": "https://www.google.com/maps?q=36.7184,37.1212",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=36.7184&mlon=37.1212&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Osmaniye",
+      "latitude": 37.0742,
+      "longitude": 36.2474,
+      "google_maps": "https://www.google.com/maps?q=37.0742,36.2474",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=37.0742&mlon=36.2474&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
+    },
+    {
+      "il": "Düzce",
+      "latitude": 40.8438,
+      "longitude": 31.1565,
+      "google_maps": "https://www.google.com/maps?q=40.8438,31.1565",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=40.8438&mlon=31.1565&zoom=10",
+      "kaynak": "Manuel doğrulama (TÜİK + Google Maps)"
     }
   ]
 }
