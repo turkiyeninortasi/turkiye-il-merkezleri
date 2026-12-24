@@ -229,14 +229,14 @@ function mkMap(){
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{
     attribution:'&copy; OSM',maxZoom:19
   }).addTo(map);
-  var mi=L.divIcon({className:'',iconSize:[14,14],iconAnchor:[7,7],
-    html:'<div style="width:14px;height:14px;background:#E8192C;border:2.5px solid #F5C842;border-radius:50%;box-shadow:0 0 10px rgba(232,25,44,.8)"></div>'});
+  var mi=L.divIcon({className:'',iconSize:[22,22],iconAnchor:[11,11],
+    html:'<div style="width:22px;height:22px;background:#E8192C;border:3px solid #F5C842;border-radius:50%;box-shadow:0 0 0 4px rgba(232,25,44,.25),0 0 18px rgba(232,25,44,.7);animation:merkez-pulse 2s infinite"></div>'});
   L.marker([39.245472,35.487361],{icon:mi}).addTo(map)
-    .bindPopup('<b>Türkiye Coğrafi Merkezi</b><br>39.245472°N 35.487361°E');
+    .bindPopup('<div style='min-width:220px'><div style='font-size:.95rem;font-weight:700;color:#F5C842;margin-bottom:.35rem'>Türkiye'nin Tam Ortası</div><div style='font-size:.82rem;color:#ede8de;margin-bottom:.2rem'>Eşrefpaşa, Yozgat</div><div style='font-size:.78rem;color:#9a8878;margin-bottom:.25rem'>Yakın köy: Çandır, Yozgat</div><div style='font-family:monospace;font-size:.88rem;color:#ede8de;margin-bottom:.3rem'>39.245472°N&nbsp;&nbsp;35.487361°E</div><div style='font-size:.7rem;color:#9a8878;margin-bottom:.4rem'>GADM 4.1 · Alan Ağırlıklı Sentroid · WGS84</div><a href='https://www.google.com/maps?q=39.245472,35.487361' target='_blank' style='font-size:.75rem;color:#E8192C'>Google Maps&#x2197;</a></div>');
   ILLER.forEach(function(il){
     if(!il.latitude)return;
     var m=L.circleMarker([il.latitude,il.longitude],{
-      radius:6,color:'#F5C842',weight:1.5,fillColor:'#E8192C',fillOpacity:.75
+      radius:7,color:'#FFD580',weight:1.5,fillColor:'#FF6B2B',fillOpacity:.85
     }).addTo(map);
     m.bindPopup('<b>'+il.il+'</b><br>'+il.latitude.toFixed(5)+'°N, '+il.longitude.toFixed(5)+'°E<br>'+
       '<a href="'+il.google_maps+'" target="_blank" style="color:#E8192C">Google Maps</a>');
