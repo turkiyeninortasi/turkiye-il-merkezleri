@@ -1,80 +1,153 @@
-# Türkiye İl Coğrafi Merkezleri
+# Türkiye İlçe Coğrafi Merkezleri
 
-> **Türkiye'nin 81 ilinin Alan Ağırlıklı Sentroid yöntemiyle hesaplanmış coğrafi merkez koordinatları.**
+> **929 ilçenin GADM 4.1 Poligon Centroid yöntemiyle hesaplanmış coğrafi merkez koordinatları.**
 
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-green.svg)](LICENSE)
-[![81 İl](https://img.shields.io/badge/İl_Sayısı-81-blue)]()
-[![WGS84](https://img.shields.io/badge/Koordinat-WGS84-orange)]()
+[![İlçe](https://img.shields.io/badge/İlçe-929-blue)]()
+[![İl](https://img.shields.io/badge/İl-81-orange)]()
+[![Koordinat](https://img.shields.io/badge/Koordinat-WGS84-lightblue)]()
+[![SYL](https://img.shields.io/badge/SYL-Ecosystem-yellow)](https://github.com/mustafa-soylu-full-stack-developer/syl)
+
+🌐 **[Canlı Site / Live Site](https://turkiyeninortasi.github.io/ilceler.html)** · **[Ana Proje / Main Project](https://github.com/turkiyeninortasi/turkiye-il-merkezleri)** · **[Issues](https://github.com/turkiyeninortasi/turkiye-il-merkezleri/issues)**
 
 ---
 
-## Hızlı Başlangıç
+## 🌍 Dil Seçin / Choose Language
 
-```python
-import urllib.request, json
+| Dil / Language | README |
+|---|---|
+| 🇹🇷 Türkçe | [tr/README.md](tr/README.md) |
+| 🇬🇧 English | [en/README.md](en/README.md) |
+| 🇪🇸 Español | [es/README.md](es/README.md) |
+| 🇫🇷 Français | [fr/README.md](fr/README.md) |
+| 🇸🇦 العربية | [ar/README.md](ar/README.md) |
+| 🇷🇺 Русский | [ru/README.md](ru/README.md) |
+| 🇩🇪 Deutsch | [de/README.md](de/README.md) |
+| 🇨🇳 中文 | [zh/README.md](zh/README.md) |
 
-url = 'https://raw.githubusercontent.com/turkiyeninortasi/turkiye-il-merkezleri/main/data/turkiye_iller.json'
-with urllib.request.urlopen(url) as r:
-    data = json.loads(r.read())
+---
 
-iller = data['iller']
-ankara = next(il for il in iller if il['il'] == 'Ankara')
-print(ankara['latitude'], ankara['longitude'])
-# → 39.780785  32.609771
-```
+## Hızlı Başlangıç / Quick Start
 
+### JavaScript
 ```javascript
-fetch('https://raw.githubusercontent.com/turkiyeninortasi/turkiye-il-merkezleri/main/data/turkiye_iller.json')
+fetch('https://raw.githubusercontent.com/turkiyeninortasi/turkiye-il-merkezleri/main/data/turkiye_ilceler_gadm.json')
   .then(r => r.json())
-  .then(data => {
-    const istanbul = data.iller.find(il => il.il === 'İstanbul');
-    console.log(istanbul.latitude, istanbul.longitude);
-    // → 41.154395  28.893981
+  .then(d => {
+    const kadikoy = d.ilceler.find(i => i.ilce === 'Kadıköy' && i.il === 'İstanbul');
+    console.log(kadikoy.latitude, kadikoy.longitude);
+    // → 40.982148   29.079124
   });
 ```
 
-## Veri Dosyaları
+### Python
+```python
+import urllib.request, json
 
-| Dosya | Format | Açıklama |
+url = 'https://raw.githubusercontent.com/turkiyeninortasi/turkiye-il-merkezleri/main/data/turkiye_ilceler_gadm.json'
+with urllib.request.urlopen(url) as r:
+    data = json.loads(r.read())
+
+# Ankara ilçeleri
+ankara = [i for i in data['ilceler'] if i['il'] == 'Ankara']
+print(len(ankara), 'Ankara ilçesi')
+# → 24 Ankara ilçesi
+
+# Belirli ilçe
+kangal = next(i for i in data['ilceler'] if i['ilce'] == 'Kangal')
+print(kangal['latitude'], kangal['longitude'])
+# → 39.214358   37.413033
+```
+
+### R
+```r
+library(jsonlite)
+data <- fromJSON('https://raw.githubusercontent.com/turkiyeninortasi/turkiye-il-merkezleri/main/data/turkiye_ilceler_gadm.json')
+ilceler <- data$ilceler
+head(ilceler[ilceler$il == "İstanbul", c("ilce","latitude","longitude")])
+```
+
+---
+
+## Veri Dosyaları / Data Files
+
+| Dosya / File | Format | Açıklama / Description |
 |---|---|---|
-| [`data/turkiye_iller.json`](data/turkiye_iller.json) | JSON | Tam veri seti |
-| [`data/turkiye_iller.csv`](data/turkiye_iller.csv) | CSV | Tablo formatı |
+| [`data/turkiye_ilceler_gadm.json`](data/turkiye_ilceler_gadm.json) | JSON | Tam veri seti / Full dataset |
+| [`data/turkiye_ilceler.csv`](data/turkiye_ilceler.csv) | CSV | Tablo formatı / Table format |
 
-## Veri Alanları
+## API Endpoint'leri / API Endpoints
 
-| Alan | Tür | Açıklama |
+```
+GET https://raw.githubusercontent.com/turkiyeninortasi/turkiye-il-merkezleri/main/data/turkiye_ilceler_gadm.json
+```
+
+## Veri Alanları / Data Fields
+
+| Alan / Field | Tür / Type | Açıklama / Description |
 |---|---|---|
-| `il` | string | İl adı |
-| `latitude` | number | Coğrafi merkez enlemi, WGS84 |
-| `longitude` | number | Coğrafi merkez boylamı, WGS84 |
-| `nuts_kodu` | string | NUTS-3 kodu |
-| `google_maps` | string | Google Maps linki |
-| `openstreetmap` | string | OpenStreetMap linki |
+| `il` | string | İl adı / Province name |
+| `ilce` | string | İlçe adı / District name |
+| `latitude` | number | Enlem, WGS84 / Latitude, WGS84 |
+| `longitude` | number | Boylam, WGS84 / Longitude, WGS84 |
+| `google_maps` | string | Google Maps linki / Google Maps URL |
+| `openstreetmap` | string | OpenStreetMap linki / OSM URL |
+| `kaynak` | string | Veri kaynağı / Data source |
 
-## Türkiye Merkezi
+## Yöntem / Method
 
-Türkiye'nin ulusal coğrafi merkezi: **39.245472°N, 35.487361°E** (Eşrefpaşa, Yozgat)
+**GADM 4.1 Poligon Centroid** — Nominatim'in şehir merkezini değil, **il/ilçe sınır poligonunun gerçek geometrik merkezini** verir.
 
-## Yöntem
+```python
+from shapely.geometry import shape
 
-Alan Ağırlıklı Sentroid (AWC) algoritması — GADM 4.1 il sınır verileri — WGS84 elipsoid.
-Detay: [cografi-merkez-metodoloji](https://github.com/turkiyeninortasi/cografi-merkez-metodoloji)
+geom = shape(feature["geometry"])
+c = geom.centroid
+if not geom.contains(c):
+    c = geom.representative_point()
 
-## Lisans
+latitude  = round(c.y, 6)
+longitude = round(c.x, 6)
+```
 
-MIT Lisansı — [turkiyeninortasi.github.io](https://turkiyeninortasi.github.io)
+## Türkiye'nin Coğrafi Merkezi / Geographic Center of Turkey
 
+**39.245472°N, 35.487361°E** — Eşrefpaşa, Yozgat
+
+## İlgili Projeler / Related Projects
+
+| Proje / Project | Açıklama / Description |
+|---|---|
+| [Türkiye'nin Ortası](https://turkiyeninortasi.github.io) | Ana site, interaktif harita |
+| [turkiye-il-merkezleri](https://github.com/turkiyeninortasi/turkiye-il-merkezleri) | 81 il koordinatları |
+| [cografi-merkez-metodoloji](https://github.com/turkiyeninortasi/cografi-merkez-metodoloji) | Hesaplama metodolojisi |
+| [Middle of Countries](https://middleofcountries.github.io) | Tüm ülkeler merkez koordinatları |
+
+## Teknik Parametreler / Technical Parameters
+
+| Parametre | Değer |
+|---|---|
+| Veri kaynağı | GADM 4.1 — UC Davis (gadm.org) |
+| Algoritma | Shapely 2.x centroid + representative_point |
+| Koordinat sistemi | WGS84 (EPSG:4326) |
+| Hassasiyet | 6 ondalık basamak (~11 cm) |
+| İl sayısı | 81 |
+| İlçe sayısı | 929 |
 
 ## SYL Ekosistemi / SYL Ecosystem
 
-Bu proje [SYL Ekosistemi](https://github.com/mustafa-soylu-full-stack-developer) araçlarıyla geliştirilmiştir.
-This project is built with the [SYL Ecosystem](https://github.com/mustafa-soylu-full-stack-developer) tools.
+Bu proje [Mustafa Soylu](https://github.com/mustafa-soylu-full-stack-developer) tarafından geliştirilen SYL ekosistemi ile oluşturulmuştur.
 
-| Araç / Tool | Açıklama / Description |
+| Araç | Açıklama |
 |---|---|
-| [SylAmbar](https://github.com/mustafa-soylu-full-stack-developer/sylambar) | JSON belge veritabanı / JSON document store |
-| [SYL](https://github.com/mustafa-soylu-full-stack-developer/syl) | İki dilli programlama dili / Bilingual scripting language |
-| [SylOz](https://github.com/mustafa-soylu-full-stack-developer/syloz) | Hash & doğrulama motoru / Hash & verification engine |
-| [SylGor](https://github.com/mustafa-soylu-full-stack-developer/sylgor) | Static site üretici / Static site generator |
+| [SYL](https://github.com/mustafa-soylu-full-stack-developer/syl) | İki dilli programlama dili |
+| [SylAmbar](https://github.com/mustafa-soylu-full-stack-developer/sylambar) | JSON belge veritabanı |
+| [SylOz](https://github.com/mustafa-soylu-full-stack-developer/syloz) | Hash & doğrulama motoru |
 
-> Developed free of charge by [Mustafa Soylu](https://github.com/mustafa-soylu-full-stack-developer) for the benefit of everyone.
+> *Mustafa SOYLU tarafından insanlık adına ücretsiz geliştirilmiştir.*
+> *Developed free of charge by Mustafa SOYLU for the benefit of everyone.*
+
+## Lisans / License
+
+MIT Lisansı — Kaynak göstererek serbestçe kullanılabilir.
+MIT License — Free to use with attribution.
