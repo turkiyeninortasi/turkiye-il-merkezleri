@@ -2,6 +2,7 @@
 
 > **Coordenadas del centroide poligonal GADM 4.1 para 929 distritos turcos.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677768.svg)](https://doi.org/10.5281/zenodo.25677768)
 [![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-green.svg)](../LICENSE)
 [![Distritos](https://img.shields.io/badge/Distritos-929-blue)]()
 
