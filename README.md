@@ -7,6 +7,7 @@
 [![İl](https://img.shields.io/badge/İl-81-orange)]()
 [![Koordinat](https://img.shields.io/badge/Koordinat-WGS84-lightblue)]()
 [![SYL](https://img.shields.io/badge/SYL-Ecosystem-yellow)](https://github.com/mustafa-soylu-full-stack-developer/syl)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677768.svg)](https://doi.org/10.5281/zenodo.25677768)
 
 🌐 **[Canlı Site / Live Site](https://turkiyeninortasi.github.io/ilceler.html)** · **[Ana Proje / Main Project](https://github.com/turkiyeninortasi/turkiye-il-merkezleri)** · **[Issues](https://github.com/turkiyeninortasi/turkiye-il-merkezleri/issues)**
 
@@ -146,6 +147,27 @@ Bu proje [Mustafa Soylu](https://github.com/mustafa-soylu-full-stack-developer) 
 
 > *Mustafa SOYLU tarafından insanlık adına ücretsiz geliştirilmiştir.*
 > *Developed free of charge by Mustafa SOYLU for the benefit of everyone.*
+
+## Atıf / Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677768.svg)](https://doi.org/10.5281/zenodo.25677768)
+
+**Türkçe:**
+> Türkiye'nin Ortası Araştırma Projesi. (2026). *Türkiye İl ve İlçe Coğrafi Merkezleri — GADM 4.1 Poligon Centroid Koordinatları*. Zenodo. https://doi.org/10.5281/zenodo.25677768
+
+**English:**
+> Türkiye'nin Ortası Research Project. (2026). *Geographic Centers of Turkey: Province and District Centroids (GADM 4.1)*. Zenodo. https://doi.org/10.5281/zenodo.25677768
+
+```bibtex
+@dataset{turkiyeninortasi2026,
+  author    = {Türkiye'nin Ortası Araştırma Projesi},
+  title     = {Geographic Centers of Turkey: Province and District Centroids (GADM 4.1)},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25677768},
+  url       = {https://doi.org/10.5281/zenodo.25677768}
+}
+```
 
 ## Lisans / License
 
