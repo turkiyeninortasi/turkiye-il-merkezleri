@@ -63,3 +63,18 @@ Detay: [cografi-merkez-metodoloji](https://github.com/turkiyeninortasi/cografi-m
 ## Lisans
 
 MIT Lisansı — [turkiyeninortasi.github.io](https://turkiyeninortasi.github.io)
+
+
+## SYL Ekosistemi / SYL Ecosystem
+
+Bu proje [SYL Ekosistemi](https://github.com/mustafa-soylu-full-stack-developer) araçlarıyla geliştirilmiştir.
+This project is built with the [SYL Ecosystem](https://github.com/mustafa-soylu-full-stack-developer) tools.
+
+| Araç / Tool | Açıklama / Description |
+|---|---|
+| [SylAmbar](https://github.com/mustafa-soylu-full-stack-developer/sylambar) | JSON belge veritabanı / JSON document store |
+| [SYL](https://github.com/mustafa-soylu-full-stack-developer/syl) | İki dilli programlama dili / Bilingual scripting language |
+| [SylOz](https://github.com/mustafa-soylu-full-stack-developer/syloz) | Hash & doğrulama motoru / Hash & verification engine |
+| [SylGor](https://github.com/mustafa-soylu-full-stack-developer/sylgor) | Static site üretici / Static site generator |
+
+> Developed free of charge by [Mustafa Soylu](https://github.com/mustafa-soylu-full-stack-developer) for the benefit of everyone.
