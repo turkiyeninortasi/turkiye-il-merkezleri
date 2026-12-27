@@ -2,6 +2,7 @@
 
 > **929 ilçenin GADM 4.1 Poligon Centroid yöntemiyle hesaplanmış coğrafi merkez koordinatları.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677768.svg)](https://doi.org/10.5281/zenodo.25677768)
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-green.svg)](../LICENSE)
 [![İlçe](https://img.shields.io/badge/İlçe-929-blue)]()
 [![WGS84](https://img.shields.io/badge/Koordinat-WGS84-lightblue)]()
