@@ -2,6 +2,7 @@
 
 > **Coordonnées du centroïde polygonal GADM 4.1 pour 929 districts turcs.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677768.svg)](https://doi.org/10.5281/zenodo.25677768)
 [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-green.svg)](../LICENSE)
 [![Districts](https://img.shields.io/badge/Districts-929-blue)]()
 
